@@ -1,8 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/OgonLabs/.github/main/profile/assets/ogonlabs-banner.jpg" alt="OgonLabs Banner" width="100%" />
+  <img src="https://github.com/user-attachments/assets/f99fe18e-cea8-4d7b-ad9a-6982c4c96a88" alt="OgonLabs Banner" width="100%" />
 </div>
-
----
 
 > [!NOTE]
 > **OgonLabs** is an open-source software organization focused on building fast, practical, and privacy-respecting tools across the web, developer workflows, and everyday utilities.
