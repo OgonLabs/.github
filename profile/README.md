@@ -1,6 +1,5 @@
 <div align="center">
-  <h1>OgonLabs</h1>
-  <p><strong>Open-source tools built for speed, simplicity, and privacy.</strong></p>
+  <img src="https://raw.githubusercontent.com/OgonLabs/.github/main/profile/assets/ogonlabs-banner.jpg" alt="OgonLabs Banner" width="100%" />
 </div>
 
 ---
